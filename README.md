@@ -22,7 +22,7 @@
   - *End-to-end Machine Learning pipeline for financial data analytics and predictive modeling.*
   - **Tech:** Python, Scikit-Learn, Pandas, SQL, Power BI.
 
-- **🚀 **[Enterprise NL2SQL Engine](https://github.com/mehdi-it-data/enterprise-nl2sql-engine)**
+- **🚀 [Enterprise NL2SQL Engine](https://github.com/mehdi-it-data/enterprise-nl2sql-engine)**
   * Contextual Text-to-SQL engine with schema retrieval, auto-correction loop, and Dockerized deployment.
   * Tech: Python, Streamlit, ChromaDB, Ollama (Qwen2.5-coder), SQLite, Docker Compose.
 
