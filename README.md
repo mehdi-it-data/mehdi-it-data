@@ -1,7 +1,7 @@
 # Hi, I'm Mehdi 👋
 
-🎓 **Ph.D. Candidate / Researcher in Information Systems (IS)**  
-🔬 Focus: **Enterprise RAG Systems, Applied Machine Learning & Predictive Analytics**  
+🚀 **AI & Software Developer | M.Sc. in IT Management & B.Sc. in Statistics**  
+🔬 Focus: **Applied AI, RAG Systems, AI Agents & Data Analytics | Python, FastAPI, SQL, Docker**  
 📍 Based in Frankfurt am Main, Germany  
 
 ---
