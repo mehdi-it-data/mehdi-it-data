@@ -12,7 +12,7 @@
 
 ---
 
-### 🔬 Featured Research & Projects
+### 🔬 Featured AI & Software Projects
 
 - **🤖 [Enterprise RAG Assistant](https://github.com/mehdi-it-data/enterprise-rag-assistant)**
   - *Contextual retrieval & LLM pipeline for enterprise knowledge management and IT support analysis.*
@@ -29,7 +29,7 @@
 ### 🛠️ Technical Capabilities & Stack
 - **AI & NLP:** RAG Architectures, Vector Search, LangChain, Prompt Engineering
 - **Data Analytics & ML:** Python (Pandas, Scikit-learn), Statistical Modeling, SPSS, SQL (MySQL)
-- **Workflow & Tools:** Git, VS Code, Jupyter, Docker
+- **Workflow & Tools:** Git, VS Code, Jupyter, Docker, FastAPI, n8n
 
 ---
 
