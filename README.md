@@ -26,6 +26,10 @@
   * Contextual Text-to-SQL engine with schema retrieval, auto-correction loop, and Dockerized deployment.
   * Tech: Python, Streamlit, ChromaDB, Ollama (Qwen2.5-coder), SQLite, Docker Compose.
 
+ * 💰 **[n8n AI Workflow Automation - Financial Triage](https://github.com/mehdi-it-data/n8n-ai-workflow-automation-financial-triage)**
+  * *End-to-end financial inquiry triage and routing automation workflow with structured urgency classification and queue escalation (`priority_risk_desk` / `standard_triage_queue`).*
+  * *Tech: n8n, Ollama (Llama 3.2), Python, Docker Compose.*
+
 ### 🛠️ Technical Capabilities & Stack
 - **AI & NLP:** RAG Architectures, Vector Search, LangChain, Prompt Engineering
 - **Data Analytics & ML:** Python (Pandas, Scikit-learn), Statistical Modeling, SPSS, SQL (MySQL)
